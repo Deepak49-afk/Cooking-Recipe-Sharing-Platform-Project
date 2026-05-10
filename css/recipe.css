@@ -1,0 +1,74 @@
+.recipe-detail-header {
+  margin-bottom: 2rem;
+}
+.recipe-detail-img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: var(--radius-xl);
+  margin-bottom: 2rem;
+}
+.recipe-detail-meta {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 2rem;
+  color: var(--text-muted);
+}
+.recipe-detail-meta div {
+  display: flex;
+  flex-direction: column;
+}
+.recipe-detail-meta span {
+  font-weight: 600;
+  color: var(--text-main);
+  font-size: 1.1rem;
+}
+.recipe-actions {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+.btn-icon {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--input-bg);
+  border: 1px solid var(--border);
+}
+.btn-icon.active {
+  background: rgba(244, 63, 94, 0.2);
+  color: var(--primary);
+  border-color: var(--primary);
+}
+.section-title {
+  font-size: 1.5rem;
+  margin: 2rem 0 1rem 0;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.5rem;
+}
+.ingredients-list, .steps-list {
+  padding-left: 1.5rem;
+  margin-bottom: 2rem;
+}
+.ingredients-list li, .steps-list li {
+  margin-bottom: 0.75rem;
+}
+.comment-box {
+  margin-bottom: 2rem;
+}
+.comment {
+  background: var(--input-bg);
+  padding: 1rem;
+  border-radius: var(--radius-md);
+  margin-bottom: 1rem;
+}
+.comment-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+.comment-author {
+  font-weight: 600;
+  color: var(--primary);
+}
